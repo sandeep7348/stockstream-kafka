@@ -17,7 +17,7 @@
 		<java.version>17</java.version>
 		<springdoc.version>3.2.0</springdoc.version>
 		<protobuf.version>4.36.2</protobuf.version>
-		<protobuf-plugin.version>5.1.11</protobuf-plugin.version>
+		<protobuf-plugin.version>5.1.13</protobuf-plugin.version>
 	</properties>
 	<dependencies>
 		<dependency>
